@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.NFC" />
+
+    <uses-feature
+        android:name="android.hardware.nfc"
+        android:required="false" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartParking">
+
+        <activity
+            android:name=".ui.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SmartParking.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="false"
+            android:label="@string/title_login"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="false"
+            android:label="@string/title_main" />
+
+        <activity
+            android:name=".ui.SpotBookingActivity"
+            android:exported="false"
+            android:label="@string/title_booking" />
+
+        <activity
+            android:name=".ui.MyBookingsActivity"
+            android:exported="false"
+            android:label="@string/title_my_bookings" />
+
+        <activity
+            android:name=".ui.TopUpActivity"
+            android:exported="false"
+            android:label="@string/title_topup"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.BindCardActivity"
+            android:exported="false"
+            android:label="@string/title_bind_card" />
+
+    </application>
+
+</manifest>

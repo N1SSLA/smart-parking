@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Parking</string>
+
+    <string name="title_login">Вход</string>
+    <string name="title_main">Парковка</string>
+    <string name="title_booking">Бронирование места</string>
+    <string name="title_my_bookings">Мои брони</string>
+    <string name="title_topup">Пополнение баланса</string>
+    <string name="title_bind_card">Привязка карты</string>
+
+    <string name="splash_subtitle">Бронирование парковочных мест</string>
+
+    <string name="login_title">Вход в систему</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">Войти</string>
+    <string name="btn_register">Зарегистрироваться</string>
+
+    <string name="main_my_bookings">Мои брони</string>
+    <string name="main_topup">Пополнить</string>
+    <string name="main_bind_card">Привязать карту</string>
+    <string name="main_refresh_hint">Потяните вниз, чтобы обновить</string>
+
+    <string name="booking_occupied_title">Занятые интервалы</string>
+    <string name="booking_free_all_day">Ближайших броней нет — место свободно</string>
+    <string name="booking_start">Начало</string>
+    <string name="booking_end">Конец</string>
+    <string name="booking_not_selected">не выбрано</string>
+    <string name="btn_book">Забронировать</string>
+
+    <string name="mybookings_empty">У вас пока нет броней</string>
+
+    <string name="topup_hint_amount">Сумма, ₽</string>
+    <string name="topup_hint_range">Введите сумму от 1 до 10000 ₽</string>
+    <string name="btn_topup">Пополнить</string>
+
+    <string name="bindcard_instructions">Приложите RFID/NFC-карту к телефону или введите UID вручную.</string>
+    <string name="hint_uid">UID карты</string>
+    <string name="btn_bind">Привязать карту</string>
+    <string name="bind_status_waiting">Ожидание карты…</string>
+    <string name="bind_status_no_nfc">NFC недоступен — введите UID вручную</string>
+</resources>
