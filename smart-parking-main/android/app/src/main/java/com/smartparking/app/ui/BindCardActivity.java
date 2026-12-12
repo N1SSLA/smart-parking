@@ -84,6 +84,10 @@ public class BindCardActivity extends AppCompatActivity {
             UiUtils.toast(this, "Приложите карту или введите UID");
             return;
         }
+        if (uid.length() > 50) {
+            UiUtils.toast(this, "UID карты — не более 50 символов");
+            return;
+        }
 
         setLoading(true);
         authRepository.bindCard(uid, new ResultCallback<UserOut>() {

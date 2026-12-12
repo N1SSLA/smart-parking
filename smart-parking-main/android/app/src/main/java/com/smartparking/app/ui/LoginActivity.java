@@ -56,6 +56,14 @@ public class LoginActivity extends AppCompatActivity {
             return;
         }
         if (register) {
+            if (login.length() > 50) {
+                etLogin.setError("Логин — не более 50 символов");
+                return;
+            }
+            if (password.length() > 128) {
+                etPassword.setError("Пароль — не более 128 символов");
+                return;
+            }
             doRegister(login, password);
         } else {
             doLogin(login, password);
