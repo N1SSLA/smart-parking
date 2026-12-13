@@ -32,7 +32,7 @@ services:
     image: cloudflare/cloudflared:latest
     container_name: smart-parking-tunnel
     restart: unless-stopped
-    command: tunnel --no-autoupdate --protocol http2 --edge-ip-version 4 run
+    command: tunnel --no-autoupdate --protocol http2 --edge-ip-version 4 --ha-connections 1 run
     environment:
       - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
     depends_on:
